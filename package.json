@@ -1,0 +1,24 @@
+{
+  "name": "tapas_v1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mcp_server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:backend": "node startBackend.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "pg": "^8.16.3",
+    "wait-port": "^1.1.0",
+    "winston": "^3.17.0"
+  }
+}

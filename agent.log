@@ -1,0 +1,3 @@
+[dotenv@17.2.1] injecting env (8) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Agent server listening on port 3000
+Ready to receive chat messages via POST to http://localhost:3000/chat

@@ -1,0 +1,20 @@
+# Ignore environment files
+*.env
+
+# Ignore node_modules everywhere
+node_modules/
+
+# Ignore temp files
+temp_files/
+
+# Ignore all JS files starting with trial_
+trial_*.js
+
+# Ignore Inactive tools
+backend/inactive_tools/
+
+#Ignore trial Reactfrontend
+frontend_react
+
+# Ignore all subfolders in frontend/ that contain "backup" in their name
+/frontend/*backup*/
